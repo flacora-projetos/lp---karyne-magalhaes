@@ -248,9 +248,9 @@ jobs:
           import {assertContentOnlyPaths} from './scripts/blog/phase7-publish.mjs';
           import {evaluateRemoteChecks,isConfirmedProgressResponse,validatePullRequestIdentity} from './scripts/blog/phase7-workflow.mjs';
           const pr=JSON.parse(fs.readFileSync(process.env.PR_BEFORE_MERGE_FILE,'utf8'));
-          const paths=[process.env.TARGET_FILE,process.env.LEGACY_SOURCE||''].filter(Boolean);
+          const paths=[process.env.TARGET_FILE].filter(Boolean);const optionalPaths=[process.env.LEGACY_SOURCE||''].filter(Boolean);
           let blockCode='';
-          try{validatePullRequestIdentity(pr,{expectedHeadSha:process.env.HEAD_SHA,expectedBaseSha:process.env.BASE_SHA,expectedPaths:paths});assertContentOnlyPaths((pr.files||[]).map(item=>item.path),process.env.ARTICLE_SLUG,process.env.LEGACY_SOURCE||'');}catch(error){blockCode=error instanceof Error?error.message:'pr_identity_invalid';}
+          try{validatePullRequestIdentity(pr,{expectedHeadSha:process.env.HEAD_SHA,expectedBaseSha:process.env.BASE_SHA,expectedPaths:paths,optionalPaths});assertContentOnlyPaths((pr.files||[]).map(item=>item.path),process.env.ARTICLE_SLUG,process.env.LEGACY_SOURCE||'');}catch(error){blockCode=error instanceof Error?error.message:'pr_identity_invalid';}
           const requiredResult=spawnSync('gh',['pr','checks',process.env.PR_NUMBER,'--repo',process.env.REPO,'--required','--json','name,state,bucket,link,workflow'],{encoding:'utf8',env:process.env});
           let requiredOk=false,required=[];const output=String(requiredResult.stdout||'').trim();
           if(output){try{required=JSON.parse(output);requiredOk=true}catch{}}

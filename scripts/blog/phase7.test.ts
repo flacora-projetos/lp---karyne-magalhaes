@@ -208,6 +208,10 @@ test('pré-merge exige HEAD, base, estado e diff exatos',()=>{
   assert.equal(validatePullRequestIdentity(pr,{expectedHeadSha:head,expectedBaseSha:base,expectedPaths:[target]}),true);
   assert.throws(()=>validatePullRequestIdentity({...pr,headRefOid:'c'.repeat(40)},{expectedHeadSha:head,expectedBaseSha:base,expectedPaths:[target]}),/pr_head_changed/);
   assert.throws(()=>validatePullRequestIdentity({...pr,files:[{path:target},{path:'src/App.tsx'}]},{expectedHeadSha:head,expectedBaseSha:base,expectedPaths:[target]}),/pr_diff_outside_allowlist/);
+  const legacy='content/blog/published/01-artigo.json';
+  assert.equal(validatePullRequestIdentity(pr,{expectedHeadSha:head,expectedBaseSha:base,expectedPaths:[target],optionalPaths:[legacy]}),true,'renomeação aparece só com o caminho novo');
+  assert.equal(validatePullRequestIdentity({...pr,files:[{path:target},{path:legacy}]},{expectedHeadSha:head,expectedBaseSha:base,expectedPaths:[target],optionalPaths:[legacy]}),true);
+  assert.throws(()=>validatePullRequestIdentity({...pr,files:[{path:legacy}]},{expectedHeadSha:head,expectedBaseSha:base,expectedPaths:[target],optionalPaths:[legacy]}),/pr_expected_file_missing/);
 });
 
 test('estado terminal só é aceito depois de resposta HTTP e payload válidos',()=>{
