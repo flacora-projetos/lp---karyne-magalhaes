@@ -1,15 +1,16 @@
 {
+  "schemaVersion": 1,
   "id": "draft-pauta-2-saliva",
   "sourceId": "wp-1498",
-  "version": 2,
+  "version": 3,
   "slug": "saliva-mau-halito-boca-seca-avaliacao",
-  "title": "Saliva e mau hálito: boca seca, fluxo salivar e o que pode ser avaliado",
-  "description": "Boca seca e baixa produção de saliva não são exatamente a mesma coisa. Veja como a saliva participa da saúde bucal e por que sintomas persistentes merecem avaliação.",
+  "title": "Boca seca causa mau hálito? Entenda o papel da saliva",
+  "description": "Boca seca pode contribuir para o mau hálito. Entenda a diferença entre sentir a boca seca e produzir pouca saliva e como isso pode ser avaliado.",
   "status": "approved",
   "body": [
     {
       "type": "p",
-      "text": "A saliva faz muito mais do que manter a boca úmida. Ela participa da mastigação e da deglutição, ajuda a remover resíduos, protege dentes e tecidos da boca e contribui para o equilíbrio do ambiente oral. Quando a pessoa sente a boca seca ou produz pouca saliva, esse equilíbrio pode mudar."
+      "text": "Sim, a boca seca pode contribuir para o mau hálito. A saliva ajuda a limpar a boca e remover resíduos. Quando há menos saliva, essa limpeza natural pode ficar prejudicada. A sensação de boca seca e a redução na produção de saliva são avaliadas separadamente."
     },
     {
       "type": "p",
@@ -114,11 +115,26 @@
   ],
   "author": "Dra. Karyne Magalhães",
   "datePublished": "2026-10-08T23:48:50.465Z",
-  "dateModified": "2026-10-08T23:48:50.465Z",
+  "dateModified": "2026-12-11T17:14:16.058Z",
+  "presentation": {
+    "kind": "image",
+    "reviewStatus": "reviewed",
+    "subject": "Retrato da Dra. Karyne",
+    "image": {
+      "file": "karyne_cta.jpg",
+      "width": 854,
+      "height": 1280,
+      "label": "Retrato da Dra. Karyne",
+      "alt": "Retrato da Dra. Karyne no consultório",
+      "caption": "Dra. Karyne Magalhães. Imagem de apresentação da profissional; não representa um exame de saliva."
+    }
+  },
   "approval": {
-    "version": 2,
+    "version": 3,
     "editorial": true,
     "clinical": true,
-    "contentHash": "0e7619a3bce9e91a433d84215a9900ed9ad273d8a03ffa0b7ec900b88ef31e8a"
+    "contentHash": "bcf3a0e823b20f7fd50ab757a4276d351c8bed3451c138c7cdf231bbbdfc7b41",
+    "presentationHash": "6b05d18be20b0fb9d187fe6549b42f3b17073db62d1438fb64684c2c7eb6401a",
+    "releaseHash": "954f0791ff49a39a1d56d6d1d1d909ec35232f8dfc689b3f6c7e5eb39590620c"
   }
 }
