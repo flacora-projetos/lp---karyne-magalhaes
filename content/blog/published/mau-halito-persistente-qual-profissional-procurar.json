@@ -1,19 +1,28 @@
 {
+  "schemaVersion": 1,
   "id": "draft-pauta-1-profissional-procurar",
   "sourceId": "wp-1362+wp-1525",
-  "version": 2,
+  "version": 3,
   "slug": "mau-halito-persistente-qual-profissional-procurar",
-  "title": "Mau hálito persistente: qual profissional procurar e o que precisa ser investigado?",
-  "description": "Entenda por que a avaliação odontológica costuma ser um bom ponto de partida para o mau hálito persistente e quando outros profissionais podem participar da investigação.",
+  "title": "Qual médico procurar para mau hálito? Saiba por onde começar",
+  "description": "Para investigar mau hálito persistente, comece pelo dentista. Entenda quando pode ser preciso consultar um otorrino ou clínico.",
   "status": "approved",
   "body": [
     {
       "type": "p",
-      "text": "Quando o mau hálito aparece só em situações pontuais, como ao acordar ou depois de muitas horas sem comer, a causa pode ser transitória. Quando o problema é persistente, recorrente ou interfere na convivência, vale investigar em vez de tentar apenas mascarar o odor com balas, enxaguantes ou soluções caseiras."
+      "text": "Se o mau hálito persiste ou volta com frequência, procure primeiro um dentista com experiência em halitose. Ele pode examinar a língua, os dentes, as gengivas e a saliva para investigar possíveis causas na boca. Se houver sinais de um problema fora da boca, ele pode orientar uma avaliação com um médico, como um otorrinolaringologista ou clínico."
     },
     {
       "type": "p",
-      "text": "A pergunta 'qual profissional devo procurar?' não tem uma resposta idêntica para todas as pessoas. A literatura clínica recente trata a halitose como um problema de causas variadas e recomenda uma avaliação estruturada antes de definir tratamento. Como grande parte dos casos está relacionada à cavidade oral, a avaliação odontológica costuma ser um ponto de partida razoável."
+      "text": "Como grande parte dos casos está relacionada à própria boca, a avaliação odontológica costuma ser o ponto de partida mais razoável. A literatura clínica recente trata a halitose como um problema de causas variadas e recomenda uma investigação estruturada antes de definir qualquer tratamento."
+    },
+    {
+      "type": "h2",
+      "text": "Existe médico especialista em mau hálito?"
+    },
+    {
+      "type": "p",
+      "text": "Não existe uma especialidade médica dedicada só ao mau hálito. Na prática, quem costuma conduzir a investigação inicial é o dentista com experiência em halitose, porque é na boca que está a origem da maior parte dos casos. Médicos como otorrinolaringologista, clínico geral ou gastroenterologista entram quando a avaliação aponta sinais de uma causa fora da boca."
     },
     {
       "type": "h2",
@@ -29,7 +38,7 @@
     },
     {
       "type": "h2",
-      "text": "Dentista, médico ou especialista em halitose?"
+      "text": "Quando o dentista encaminha para otorrino ou outro médico"
     },
     {
       "type": "p",
@@ -67,6 +76,18 @@
     {
       "type": "p",
       "text": "Se o mau hálito persiste apesar de higiene adequada, volta com frequência ou está afetando relações pessoais e profissionais, uma avaliação pode reduzir a incerteza e direcionar os próximos passos. Também é importante procurar atendimento quando existem outros sintomas relevantes, como dor, sangramento gengival persistente, feridas, dificuldade para engolir, alterações importantes de boca seca ou sintomas de garganta que não melhoram."
+    },
+    {
+      "type": "h2",
+      "text": "Resumo: por onde começar"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "mau hálito persistente ou que volta com frequência: comece por um dentista com experiência em halitose",
+        "sinais de causa fora da boca, como sinusite, amígdalas ou refluxo: o dentista pode orientar avaliação com otorrino, clínico ou gastroenterologista",
+        "outros sintomas importantes, como dor, feridas, sangramento ou dificuldade para engolir: procure atendimento sem esperar"
+      ]
     },
     {
       "type": "h2",
@@ -112,11 +133,26 @@
   ],
   "author": "Dra. Karyne Magalhães",
   "datePublished": "2026-10-08T23:48:50.465Z",
-  "dateModified": "2026-10-08T23:48:50.465Z",
+  "dateModified": "2026-12-11T16:45:49.223Z",
+  "presentation": {
+    "kind": "image",
+    "reviewStatus": "reviewed",
+    "subject": "Demonstração odontológica",
+    "image": {
+      "file": "avaliacao_paciente.jpg",
+      "width": 854,
+      "height": 1280,
+      "label": "Demonstração odontológica",
+      "alt": "Dra. Karyne demonstrando um modelo odontológico",
+      "caption": "Dra. Karyne demonstrando um modelo odontológico. A imagem não mostra atendimento a um paciente."
+    }
+  },
   "approval": {
-    "version": 2,
+    "version": 3,
     "editorial": true,
     "clinical": true,
-    "contentHash": "cbe6a4b74bae8daaa3f2a8f3ff59d3baf03d07e72924acdc8533ea56f258e702"
+    "contentHash": "530a5d9f96cd526ef5b29f264a01da9f30d5d6d3a4fb4b4577bc596024cf21aa",
+    "presentationHash": "f6dc57c76d88444244359f4766c9c0a1bbbe2eb150351e2e25d9810ed2a4605b",
+    "releaseHash": "775426a08999d26ea1a45e2151bbf9c322b6f59821e6bcb9d4394ecddd0d7da1"
   }
 }
