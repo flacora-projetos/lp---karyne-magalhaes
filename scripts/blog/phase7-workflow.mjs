@@ -45,7 +45,9 @@ export function evaluateRemoteChecks({queryAvailable=true,requiredChecks=[],roll
   return {state:'wait',code:'checks_not_ready_or_merge_blocked'};
 }
 
-export function validatePullRequestIdentity(pr,{expectedHeadSha='',expectedBaseSha='',expectedPaths=[]}={}){
+// optionalPaths: arquivos que o PR pode conter, mas que o GitHub pode omitir.
+// Ex.: arquivo legado renomeado para o slug; a lista de arquivos do PR mostra só o caminho novo.
+export function validatePullRequestIdentity(pr,{expectedHeadSha='',expectedBaseSha='',expectedPaths=[],optionalPaths=[]}={}){
   if(!pr||typeof pr!=='object')throw new Error('pr_identity_unavailable');
   if(!SHA40.test(String(expectedHeadSha||''))||!SHA40.test(String(expectedBaseSha||'')))throw new Error('expected_pr_identity_invalid');
   if(String(pr.state||'').toUpperCase()!=='OPEN')throw new Error('pr_not_open');
@@ -53,11 +55,12 @@ export function validatePullRequestIdentity(pr,{expectedHeadSha='',expectedBaseS
   if(String(pr.headRefOid||'')!==String(expectedHeadSha))throw new Error('pr_head_changed');
   if(String(pr.baseRefOid||'')!==String(expectedBaseSha))throw new Error('pr_base_changed');
   if(String(pr.mergeable||'').toUpperCase()!=='MERGEABLE')throw new Error('pr_not_mergeable');
-  const allowed=new Set((expectedPaths||[]).filter(Boolean).map(value=>String(value).replaceAll('\\','/')));
+  const norm=list=>(list||[]).filter(Boolean).map(value=>String(value).replaceAll('\\','/'));
+  const required=new Set(norm(expectedPaths));const allowed=new Set([...required,...norm(optionalPaths)]);
   const files=(pr.files||[]).map(item=>String(item?.path||'').replaceAll('\\','/')).filter(Boolean);
   if(files.length===0)throw new Error('pr_diff_unavailable');
   if(files.some(file=>!allowed.has(file)))throw new Error('pr_diff_outside_allowlist');
-  for(const required of allowed)if(!files.includes(required))throw new Error('pr_expected_file_missing');
+  for(const path of required)if(!files.includes(path))throw new Error('pr_expected_file_missing');
   return true;
 }
 
