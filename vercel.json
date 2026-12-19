@@ -1,4 +1,7 @@
 {
+  "git": {
+    "deploymentEnabled": { "main": true, "previa/**": true, "**": false }
+  },
   "crons": [{"path": "/api/blog-gsc-cron", "schedule": "0 9 * * *"}],
   "functions": {
     "api/editorial-draft.ts": {"maxDuration": 300},
