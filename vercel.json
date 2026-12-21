@@ -11,14 +11,6 @@
   },
   "headers": [
     {
-      "source": "/gads",
-      "headers": [{"key": "X-Robots-Tag", "value": "noindex, follow"}]
-    },
-    {
-      "source": "/gads/",
-      "headers": [{"key": "X-Robots-Tag", "value": "noindex, follow"}]
-    },
-    {
       "source": "/admin",
       "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]
     },
